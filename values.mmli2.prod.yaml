@@ -4,7 +4,7 @@ ingress:
   annotations:
     kubernetes.io/tls-acme: "true"
     traefik.ingress.kubernetes.io/router.tls: "true"
-    traefik.ingress.kubernetes.io/router.middlewares: oauth2-proxy-cors-header@kubernetescrd
+    traefik.ingress.kubernetes.io/router.middlewares: alphasynthesis-oauth2-proxy-cors-header@kubernetescrd
 
 config:
   enableGPU: true
